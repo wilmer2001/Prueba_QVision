@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="315.754" tests="16" skipped="0" failures="3" errors="0">
+<testcase classname="Bonos de Regalo" name="Navegacion exitosa al modulo de Bonos de regalo" time="7.479">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en la opcion "Bonos de regalo" del menu...........passed
+Then el sistema carga la pagina de Bonos de regalo..........................passed
+And se muestra la informacion sobre los bonos disponibles...................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bonos de Regalo" name="Verificacion del contenido de la pagina de Bonos de regalo" time="18.238">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en la opcion "Bonos de regalo" del menu...........passed
+Then el sistema carga la pagina de Bonos de regalo..........................passed
+And el titulo de la pagina contiene "Bonos".................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login de Usuario" name="Inicio de sesion exitoso con credenciales validas" time="21.592">
+<system-out><![CDATA[
+Given el usuario accede al login de la Pagina...............................passed
+When el usuario ingresa su cedula "123456781" en el campo de usuario........passed
+And el usuario ingresa su contrasena "123456QA2"............................passed
+And el usuario hace clic en el boton Iniciar Sesion.........................passed
+Then el sistema autentica al usuario correctamente..........................passed
+And el usuario es redirigido al panel de Mi Cuenta..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login de Usuario" name="Inicio de sesion fallido con contrasena incorrecta" time="5.285">
+<system-out><![CDATA[
+Given el usuario accede al login de la Pagina...............................passed
+When el usuario ingresa su cedula "123456789" en el campo de usuario........passed
+And el usuario ingresa su contrasena "ContraseñaWrong1".....................passed
+And el usuario hace clic en el boton Iniciar Sesion.........................passed
+Then el sistema muestra un mensaje de error de credenciales incorrectas.....passed
+And el usuario permanece en la pagina de login..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Mi Cuenta - Gestion del Perfil de Usuario" name="Modificacion exitosa del email del usuario registrado" time="40.664">
+<failure type="java.lang.AssertionError" message="No se pudo iniciar sesión ni registrar al usuario de prueba">
+<![CDATA[java.lang.AssertionError: No se pudo iniciar sesión ni registrar al usuario de prueba
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.MiCuentaSteps.usuarioIniciaSeison(MiCuentaSteps.java:46)
+	at ✽.el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/mi_cuenta.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Given el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*".failed
+And el usuario se encuentra en el panel de Mi Cuenta........................skipped
+When el usuario navega a la seccion Detalles de la cuenta...................skipped
+And el usuario actualiza su email con "juan.updated@test.com"...............skipped
+And el usuario hace clic en el boton Guardar cambios........................skipped
+Then el sistema muestra un mensaje de actualizacion exitosa.................skipped
+And el email del usuario queda actualizado a "juan.updated@test.com"........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Mi Cuenta - Gestion del Perfil de Usuario" name="Visualizacion del historial de pedidos" time="37.913">
+<failure type="java.lang.AssertionError" message="No se pudo iniciar sesión ni registrar al usuario de prueba">
+<![CDATA[java.lang.AssertionError: No se pudo iniciar sesión ni registrar al usuario de prueba
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.MiCuentaSteps.usuarioIniciaSeison(MiCuentaSteps.java:46)
+	at ✽.el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/mi_cuenta.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Given el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*".failed
+And el usuario se encuentra en el panel de Mi Cuenta........................skipped
+When el usuario navega a la seccion Pedidos.................................skipped
+Then el sistema muestra el historial de pedidos del usuario.................skipped
+And se visualiza el estado de cada pedido...................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion exitosa al modulo de categoria - Example #1.1" time="16.967">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en el modulo "Zapatos" del menu principal.........passed
+Then el sistema carga la pagina de la categoria "Zapatos"...................passed
+And se muestran productos en la pagina de categoria.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion exitosa al modulo de categoria - Example #1.2" time="25.574">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en el modulo "Bolsos" del menu principal..........passed
+Then el sistema carga la pagina de la categoria "Bolsos"....................passed
+And se muestran productos en la pagina de categoria.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion exitosa al modulo de categoria - Example #1.3" time="20.005">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en el modulo "Cinturones" del menu principal......passed
+Then el sistema carga la pagina de la categoria "Cinturones"................passed
+And se muestran productos en la pagina de categoria.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion exitosa al modulo de categoria - Example #1.4" time="29.495">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en el modulo "Accesorios" del menu principal......passed
+Then el sistema carga la pagina de la categoria "Accesorios"................passed
+And se muestran productos en la pagina de categoria.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion exitosa al modulo de categoria - Example #1.5" time="17.013">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en el modulo "Outlet" del menu principal..........passed
+Then el sistema carga la pagina de la categoria "Outlet"....................passed
+And se muestran productos en la pagina de categoria.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Navegacion por Modulos de Categorias" name="Navegacion al modulo de PQRS" time="23.713">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina principal de Bon-bonite..........passed
+When el usuario hace clic en la opcion PQRS del menu........................passed
+Then el sistema carga la pagina de PQRS.....................................passed
+And se muestra el formulario de peticiones, quejas, reclamos y sugerencias..passed
+]]></system-out>
+</testcase>
+<testcase classname="Formulario PQRS" name="Envio exitoso del formulario PQRS" time="12.925">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina de PQRS de Bon-bonite............passed
+When el usuario completa el formulario PQRS con los siguientes datos:.......passed
+And el usuario marca el checkbox de consentimiento de datos.................passed
+And el usuario hace clic en el boton CREAR PQRS.............................passed
+Then el sistema confirma el envio del formulario PQRS exitosamente..........passed
+]]></system-out>
+</testcase>
+<testcase classname="Formulario PQRS" name="Envio fallido del formulario PQRS con campos vacios" time="9.783">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina de PQRS de Bon-bonite............passed
+When el usuario no completa ningun campo del formulario PQRS................passed
+And el usuario hace clic en el boton CREAR PQRS.............................passed
+Then el formulario PQRS no es enviado.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Registro de Usuario" name="Registro exitoso de nuevo usuario" time="11.475">
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina de Mi Cuenta de Bon-bonite.......passed
+When el usuario completa el formulario de registro con los siguientes datos:.passed
+And el usuario acepta el tratamiento de datos personales....................passed
+And el usuario hace clic en el boton Registrarme............................passed
+Then el sistema muestra un mensaje de bienvenida al usuario.................passed
+And el usuario queda autenticado en el sistema..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Registro de Usuario" name="Registro fallido con contraseñas que no coinciden" time="17.395">
+<failure type="java.lang.AssertionError" message="Mensaje de error esperado no encontrado: Las contraseñas no coinciden">
+<![CDATA[java.lang.AssertionError: Mensaje de error esperado no encontrado: Las contraseñas no coinciden
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.RegistroSteps.verificarMensajeError(RegistroSteps.java:88)
+	at ✽.el sistema muestra el mensaje de error "Las contraseñas no coinciden"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/registro.feature:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given el usuario se encuentra en la pagina de Mi Cuenta de Bon-bonite.......passed
+When el usuario completa el formulario de registro con los siguientes datos:.passed
+And el usuario acepta el tratamiento de datos personales....................passed
+And el usuario hace clic en el boton Registrarme............................passed
+Then el sistema muestra el mensaje de error "Las contraseñas no coinciden"..failed
+And el usuario no es registrado en el sistema...............................skipped
+]]></system-out>
+</testcase>
+</testsuite>

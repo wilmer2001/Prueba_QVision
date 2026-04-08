@@ -1,0 +1,25 @@
+-------------------------------------------------------------------------------
+Test set: com.bonbonite.runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 316.3 s <<< FAILURE! -- in com.bonbonite.runner.TestRunner
+Mi Cuenta - Gestion del Perfil de Usuario.Modificacion exitosa del email del usuario registrado -- Time elapsed: 40.67 s <<< FAILURE!
+java.lang.AssertionError: No se pudo iniciar sesión ni registrar al usuario de prueba
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.MiCuentaSteps.usuarioIniciaSeison(MiCuentaSteps.java:46)
+	at ✽.el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/mi_cuenta.feature:10)
+
+Mi Cuenta - Gestion del Perfil de Usuario.Visualizacion del historial de pedidos -- Time elapsed: 37.92 s <<< FAILURE!
+java.lang.AssertionError: No se pudo iniciar sesión ni registrar al usuario de prueba
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.MiCuentaSteps.usuarioIniciaSeison(MiCuentaSteps.java:46)
+	at ✽.el usuario ha iniciado sesion con cedula "123456789" y contrasena "Test1234*"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/mi_cuenta.feature:10)
+
+Registro de Usuario.Registro fallido con contraseñas que no coinciden -- Time elapsed: 17.40 s <<< FAILURE!
+java.lang.AssertionError: Mensaje de error esperado no encontrado: Las contraseñas no coinciden
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.bonbonite.steps.RegistroSteps.verificarMensajeError(RegistroSteps.java:88)
+	at ✽.el sistema muestra el mensaje de error "Las contraseñas no coinciden"(file:///C:/Users/Wilmer/Pictures/PruebaTecnicaQA_Vision/bonbonite-automation/src/test/resources/features/registro.feature:37)
+

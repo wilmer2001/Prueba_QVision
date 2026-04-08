@@ -1,0 +1,13 @@
+com\bonbonite\pages\LoginRegisterPage.class
+com\bonbonite\runner\TestRunner.class
+com\bonbonite\steps\MiCuentaSteps.class
+com\bonbonite\pages\HomePage.class
+com\bonbonite\steps\Hooks.class
+com\bonbonite\pages\BasePage.class
+com\bonbonite\steps\LoginSteps.class
+com\bonbonite\steps\PQRSSteps.class
+com\bonbonite\utils\DriverManager.class
+com\bonbonite\steps\NavegacionSteps.class
+com\bonbonite\steps\RegistroSteps.class
+com\bonbonite\pages\PQRSPage.class
+com\bonbonite\pages\MiCuentaPage.class
